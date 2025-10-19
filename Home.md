@@ -1,4 +1,4 @@
-# 🏠 New Style – Tienda de ropa formal para caballero
+New Style – Tienda de ropa formal para caballero
 
 Bienvenido al repositorio de documentación del proyecto **New Style**, una plataforma web enfocada en la venta de ropa formal para caballero.
 
