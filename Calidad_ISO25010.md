@@ -47,7 +47,7 @@ Su aplicación permite evaluar y mejorar la calidad del sitio web **New Style**.
 ## 🧪 4. Instrumentos de evaluación utilizados
 
 - **Pruebas funcionales:** validación de requisitos mediante casos de uso.  
-- **Pruebas de rendimiento:** Lighthouse, GTmetrix.  
+- **Pruebas de rendimiento:** Selenium.  
 - **Pruebas de compatibilidad:** navegadores y dispositivos móviles.  
 - **Pruebas de usabilidad:** entrevistas con usuarios, pruebas A/B.  
 - **Pruebas de seguridad:** OWASP ZAP, análisis de vulnerabilidades.  
