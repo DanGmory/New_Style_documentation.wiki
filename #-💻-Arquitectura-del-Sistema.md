@@ -1,5 +1,3 @@
-# 💻 Arquitectura del Sistema
-
 ## 🧩 Estructura general
 El proyecto está desarrollado bajo el patrón **MVC (Modelo - Vista - Controlador)** con las siguientes tecnologías:
 
