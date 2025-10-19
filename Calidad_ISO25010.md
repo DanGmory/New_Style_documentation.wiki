@@ -1,6 +1,6 @@
 # 🧾 Evaluación de Calidad – ISO/IEC 25010  
 **Proyecto:** New Style – Tienda de ropa formal para caballero  
-**Versión:** 1.0  
+**Versión:** 2.0  
 **Autor:** Equipo de desarrollo  
 **Fecha:** Octubre 2025  
 
