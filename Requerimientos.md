@@ -33,4 +33,3 @@ Todos los RF tienen prioridad **Alta/Esencial** o **Media/Deseado** y fueron val
 🏫 **Formación:** SENA – Centro de Electricidad, Electrónica y Telecomunicaciones  
 📅 **Fecha:** Octubre 2025  
 
-🔗 [⬅️ Anterior: Descripción General](Descripcion_Sistema) | [Siguiente ➡️ Referencias Normativas](Referencias)
