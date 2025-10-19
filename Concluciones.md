@@ -13,5 +13,3 @@ Se recomienda:
 - Realizar pruebas continuas de calidad con herramientas automatizadas.  
 
 ---
-
-🔗 [⬅️ Anterior: Resultados](Resultados) | [Siguiente ➡️ Anexos](Anexos)
