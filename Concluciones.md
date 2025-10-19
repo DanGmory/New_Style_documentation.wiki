@@ -22,4 +22,4 @@ En conclusión, **New Style** constituye una herramienta sólida para la digital
 ---
 
 
-🔗 [⬅️ Anterior: Responsabilidades](Responsabilidades) | [Siguiente ➡️ Anexos](Anexos)
+🔗 [⬅️ Anterior: Responsabilidades](Responsabilidades) 
