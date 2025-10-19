@@ -19,4 +19,5 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [🎨 Frontend / UI](Frontend_UI)
 - [🚀 Despliegue](Despliegue)
 - [📘 Manual del Usuario](Manual_Usuario)
+- [📏 Alcance](Alcance)
 
