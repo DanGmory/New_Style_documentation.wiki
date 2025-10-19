@@ -1,4 +1,4 @@
-# ⚙️ Backend / API
+# ⚙️ Backend
 
 El backend de **New Style** está desarrollado en **Node.js con Express**.
 
