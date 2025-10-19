@@ -13,10 +13,11 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 
 - [Objetivos](Objetivos)
 - [Arquitectura](Arquitectura)
+- [Descripcion Sistema](Descripcion_Sistema)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
 - [Backend / API](Backend)
 - [Frontend / UI](Frontend_UI)
-- [Despliegue](Despliegue)
+- [Implementacion](Implementacion)
 - [Alcance](Alcance)
 - [Concluciones](Concluciones)
 
