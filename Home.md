@@ -11,13 +11,12 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 
 ## 📂 Contenido del Wiki
 
-- [🎯 Objetivos](Objetivos)
-- [💻 Arquitectura](Arquitectura)
-- [🧩 Base de Datos](Base_de_Datos)
-- [🧪 Calidad ISO/IEC 25010](Calidad_ISO25010)
-- [⚙️ Backend / API](Backend_API)
-- [🎨 Frontend / UI](Frontend_UI)
-- [🚀 Despliegue](Despliegue)
-- [📘 Manual del Usuario](Manual_Usuario)
-- [📏 Alcance](Alcance)
+- [Objetivos](Objetivos)
+- [Arquitectura](Arquitectura)
+- [Calidad ISO/IEC 25010](Calidad_ISO25010)
+- [Backend / API](Backend_API)
+- [Frontend / UI](Frontend_UI)
+- [Despliegue](Despliegue)
+- [Alcance](Alcance)
+- [Concluciones](Concluciones)
 
