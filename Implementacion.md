@@ -1,5 +1,3 @@
-# 🚀 Despliegue e Instalación
-
 ## 🧰 Requisitos previos
 - Node.js 18+
 - MySQL Server
