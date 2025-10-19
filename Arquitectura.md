@@ -17,4 +17,4 @@ El sistema ofrece una experiencia completa para clientes y administradores:
 ---
 
 [Diagrama](https://drive.google.com/file/d/1bpK2twg3HgfSjX1Cw_TEQE7kuJ5sVr37/view?usp=sharing)
-🔗 [⬅️ Anterior: Alcance](Alcance) | [Siguiente ➡️ Requerimientos del Sistema](Requerimientos)
+
