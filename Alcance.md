@@ -1,5 +1,3 @@
-📏 Alcance
-
 El sistema **New Style** está diseñado para cubrir las necesidades de una tienda virtual enfocada en ropa formal para caballeros.
 
 Incluye las siguientes funcionalidades:
