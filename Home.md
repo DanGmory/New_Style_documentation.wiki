@@ -12,6 +12,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 ## 📂 Contenido del Wiki
 
 - [Objetivos](Objetivos)
+- [Alcance](Alcance)
 - [Arquitectura](Arquitectura)
 - [Descripcion Sistema](Descripcion_Sistema)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
@@ -19,5 +20,6 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Frontend / UI](Frontend_UI)
 - [Implementacion](Implementacion)
 - [Alcance](Alcance)
+- [Responsables](Responsabilidades)
 - [Concluciones](Concluciones)
 
