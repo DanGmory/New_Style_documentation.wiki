@@ -16,5 +16,3 @@
 © 2025 New Style. Todos los derechos reservados.
 
 ---
-
-🔗 [🏠 Volver al inicio](Home) | [⬆️ Ir arriba](#)
