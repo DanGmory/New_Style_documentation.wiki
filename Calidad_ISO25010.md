@@ -71,6 +71,7 @@ El sistema **New Style** cumple con la mayoría de los criterios del modelo **IS
 **Conclusión general:**  
 > El sitio web *New Style* alcanza un nivel de calidad alto según el modelo ISO/IEC 25010, siendo un producto funcional, usable y mantenible, con potencial de mejora en seguridad y desempeño.
 
+[Documento del modelo](https://docs.google.com/document/d/16CmhWUUZENzzJvJ1_VN_ehPl0iVor4fkeTsso4yWTkE/edit?usp=sharing)
 ---
 
 **© 2025 – Equipo de desarrollo “New Style”**
