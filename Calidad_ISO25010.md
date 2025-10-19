@@ -74,6 +74,9 @@ El sistema **New Style** cumple con la mayoría de los criterios del modelo **IS
 [Documento del modelo](https://docs.google.com/document/d/16CmhWUUZENzzJvJ1_VN_ehPl0iVor4fkeTsso4yWTkE/edit?usp=sharing)
 
 [Formulario](https://docs.google.com/forms/d/1UVN8GA3O2PPTtuRFPoefqwisMwHbMCf8ZHXJBwCDoGA/edit#responses)
+
+
+[Documento](https://docs.google.com/document/d/10gbmwB8PMgyYcvFUfvzSXLx5FZgxqEfsDW38Ct6FVGk/edit?usp=sharing)
 ---
 
 **© 2025 – Equipo de desarrollo “New Style”**
