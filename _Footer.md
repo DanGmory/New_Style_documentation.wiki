@@ -1,7 +1,5 @@
 ---
 
-## 🪶 Créditos y Referencias
-
 **Proyecto:** *New Style – Tienda de ropa formal para caballero*  
 **Tipo:** Aplicación Web  
 **Desarrollado por:**  
