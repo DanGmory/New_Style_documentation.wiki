@@ -1,12 +1,21 @@
-# 🎯 Objetivos del Proyecto
+# 🎯 Objetivos
 
-## Objetivo general
-Desarrollar un sitio web moderno y funcional para la venta de ropa formal para caballero, que brinde una experiencia intuitiva, segura y atractiva.
+## 2.1 Objetivo general
+Garantizar la calidad, trazabilidad y correcta documentación del proyecto web **“New Style”**, mediante la aplicación del modelo de calidad **ISO/IEC 25010**, asegurando que el software cumpla con los estándares de funcionalidad, fiabilidad, usabilidad, eficiencia, mantenibilidad, portabilidad, seguridad y adecuación funcional.
 
-## Objetivos específicos
-- Permitir la navegación por categorías (camisas, Abrigos, zapatos).
-- Facilitar la búsqueda por talla, color, marca y precio.
-- Ofrecer registro de usuarios y autenticación segura.
-- Implementar un carrito de compras dinámico.
-- Integrar panel administrativo para la gestión de productos y pedidos.
-- Aplicar los estándares de calidad ISO/IEC 25010.
+## 2.2 Objetivos específicos
+- Aplicar el modelo **ISO/IEC 25010** como referencia para evaluar las características de calidad del sistema web “New Style”.  
+- Documentar los requerimientos funcionales y no funcionales que conforman la estructura técnica del proyecto.  
+- Registrar las tecnologías, metodologías y herramientas utilizadas durante el desarrollo del sistema.  
+- Describir los procesos de verificación y validación realizados para asegurar el cumplimiento de los criterios de calidad definidos.  
+- Identificar oportunidades de mejora en el diseño, desarrollo e implementación del software.  
+- Establecer la trazabilidad de los procesos y resultados mediante una documentación clara, estructurada y conforme a los estándares de ingeniería de software.
+
+---
+
+📘 **Proyecto:** New Style – Tienda de ropa formal para caballero  
+👨‍💻 **Autor:** Equipo de Desarrollo New Style  
+🏫 **Formación:** SENA – Centro de Electricidad, Electrónica y Telecomunicaciones  
+📅 **Fecha:** Octubre 2025  
+
+🔗 [⬅️ Anterior: Introducción](Introducción) | [Siguiente ➡️ Alcance](Alcance)
