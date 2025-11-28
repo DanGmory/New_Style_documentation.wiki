@@ -68,4 +68,4 @@ SELECT COUNT(*) FROM orders;
 -- Verificación de relaciones FK
 -- Pruebas funcionales: login, carrito, pago, etc.
 
-[Documento](uhttps://docs.google.com/document/d/1PKiJlZ70D6bRQIqN5SeUpvcIe4u4LBze/edit?usp=drive_link&ouid=104972620906924971489&rtpof=true&sd=truerl)
+## [Documento](uhttps://docs.google.com/document/d/1PKiJlZ70D6bRQIqN5SeUpvcIe4u4LBze/edit?usp=drive_link&ouid=104972620906924971489&rtpof=true&sd=truerl)
