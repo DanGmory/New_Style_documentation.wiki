@@ -1,179 +1,65 @@
 🖥️ Descripción General
 
-El Manual de Usuario Web documenta cómo los usuarios pueden navegar, registrarse, iniciar sesión y utilizar las funciones principales del sitio web New Style, incluyendo catálogo de productos, carrito de compras, blog de moda y panel administrativo.
+Guía rápida para el uso del sitio web New Style, incluyendo registro, login, navegación, compras y administración del sistema.
 
-Está dirigido tanto a usuarios finales como a administradores del sistema.
+👤 Registro e Inicio de Sesión
 
-👤 Acceso de Usuario
-🔐 Registro
+- Para registrarse, ingresar al icono de perfil, completar nombre, correo y contraseña, y presionar Registrar.
 
-Ingresar al sitio web.
-
-Seleccionar el ícono de perfil.
-
-Completar:
-
-Nombre
-
-Correo electrónico
-
-Contraseña
-
-Presionar Registrar.
-El sistema redirige nuevamente al Landing Page.
-
-🔑 Inicio de Sesión
-
-Desde el Landing Page, seleccionar perfil.
-
-Completar:
-
-Correo electrónico
-
-Contraseña
-
-Seleccionar Aceptar.
-El sistema inicia sesión y vuelve al Landing Page.
+- Para iniciar sesión, abrir el icono de perfil, ingresar correo y contraseña y presionar Aceptar.
 
 📰 Blog de Moda
 
-El usuario puede ingresar al Blog de Moda desde el menú principal.
-Incluye:
+- Sección de solo lectura con actualizaciones, textos e imágenes sobre tendencias de moda.
 
-Actualizaciones de estilo.
+🛍️ Productos & Catálogo
 
-Imágenes informativas.
+- Desde Productos, el usuario puede navegar categorías y ver detalles de cada artículo.
 
-Lectura informativa (solo lectura).
+- Cada producto puede agregarse al carrito desde su vista individual.
 
-🛒 Productos y Carrito
-🛍️ Ver productos
+🛒 Carrito de Compras
 
-Seleccionar Productos en el menú.
+Muestra:
 
-Elegir una categoría.
+- Lista de productos
 
-Seleccionar un producto específico para ver su información.
+- Cantidades
 
-➕ Agregar al carrito
+- Precios
 
-Cada producto cuenta con un botón Agregar al carrito.
+- Subtotal, IVA y total
+- Incluye el botón Continuar con el pedido.
 
-🧾 Ver carrito
+👤 Perfil de Usuario
 
-Desde cualquier página, seleccionar el icono del carrito.
+- El usuario puede actualizar:
 
-El usuario observa:
+- Nombre y apellidos
 
-Lista de productos agregados
+- Documento y teléfono
 
-Cantidad
+- Imagen de perfil
 
-Precio unitario
-
-Subtotal
-
-IVA
-
-Total
-
-Botón Continuar con el pedido
-
-👤 Gestión de Perfil
-
-Desde el icono de perfil, el usuario puede acceder a:
-
-Mi perfil
-
-Editar Perfil
-
-El formulario incluye:
-
-Nombre
-
-Apellidos
-
-Teléfono
-
-Tipo y número de documento
-
-Foto de perfil (con subida de imagen)
-
-Email
-
-El usuario puede guardar cambios o volver al inicio.
+- Correo electrónico
 
 🏷️ Marcas
 
-La opción Marcas permite visualizar todas las marcas disponibles dentro de la plataforma.
+- Sección donde se listan todas las marcas disponibles en el sistema.
 
-🛠️ Panel Administrativo (Dashboard)
-
-Solo disponible para usuarios con rol Administrador.
-
-Incluye módulos para gestionar:
-
+🛠️ Dashboard Administrativo (solo administradores)
 👥 Usuarios
 
-Funciones disponibles:
-
-Ver lista de usuarios
-
-Ver usuario
-
-Editar usuario
-
-Eliminar usuario
-
-Crear usuario
-Campos: nombre, email, contraseña, rol, estado, empresa (opcional)
+- Crear, ver, editar y eliminar usuarios.
 
 📦 Productos
 
-Permite:
-
-Ver productos
-
-Editar
-
-Eliminar
-
-Crear nuevos productos
-
-Campos para nuevos productos:
-
-Nombre
-
-Cantidad
-
-Categoría
-
-Descripción
-
-Precio
-
-Marca, color, talla, tipo de producto
-
-Imagen
+- Gestionar productos: ver, agregar, editar, eliminar.
 
 🛡️ Roles
 
-Funciones:
-
-Ver roles
-
-Crear rol
-
-Editar rol
-
-Eliminar rol
-
-Campo requerido:
-
-Nombre del rol
+- Crear, editar y eliminar roles.
 
 👤 Perfiles
 
-El administrador puede agregar, editar, ver y eliminar perfiles desde el módulo correspondiente.
-
-[Documento](url)
+- Administrar perfiles: creación, edición, visualización y eliminación
