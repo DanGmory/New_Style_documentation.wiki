@@ -13,6 +13,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 
 - [Objetivos](Objetivos)
 - [Alcance](Alcance)
+- [Documento de Testing y Calidad](Testing y Calidad)
 - [Arquitectura](Arquitectura)
 - [Descripcion Sistema](Descripcion_Sistema)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
@@ -22,4 +23,5 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Alcance](Alcance)
 - [Responsables](Responsabilidades)
 - [Concluciones](Concluciones)
+
 
