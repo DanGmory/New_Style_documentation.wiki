@@ -19,7 +19,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Backend / API](Backend)
 - [Frontend / UI](Frontend_UI)
 - [Implementacion](Implementacion)
-- [Manual De Usuario](url)
+- [Manual De Usuario](Manual De Usuario)
 - [Alcance](Alcance)
 - [Responsables](Responsabilidades)
 - [Concluciones](Concluciones)
