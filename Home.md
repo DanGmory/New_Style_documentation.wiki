@@ -14,6 +14,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Objetivos](Objetivos)
 - [Alcance](Alcance)
 - [Testing y Calidad](https://github.com/DanGmory/New_Style_documentation/wiki/Documento-de-Testing-y-Calidad)
+- [Inventario de Condiciones del Sistema](url)
 - [Arquitectura](Arquitectura)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
 - [Backend / API](Backend)
