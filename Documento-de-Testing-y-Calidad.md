@@ -64,3 +64,5 @@ Se definieron mejoras continuas:</p>
 <p data-start="4380" data-end="4430">Actualización constante de documentación y normas.</p></li></ul><!--EndFragment-->
 </body>
 </html>
+
+[Documento](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FDanGmory%2FNew_Style_documentation%2Frefs%2Fheads%2Fmain%2Fdocs%2F[Documento_testing.docx](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FDanGmory%2FNew_Style_documentation%2Frefs%2Fheads%2Fmain%2Fdocs%2FDocumento_testing.docx&wdOrigin=BROWSELINK)&wdOrigin=BROWSELINK)
