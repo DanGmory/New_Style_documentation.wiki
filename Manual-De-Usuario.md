@@ -2,23 +2,23 @@
 
 Guía rápida para el uso del sitio web New Style, incluyendo registro, login, navegación, compras y administración del sistema.
 
-👤 Registro e Inicio de Sesión
+## 👤 Registro e Inicio de Sesión
 
 - Para registrarse, ingresar al icono de perfil, completar nombre, correo y contraseña, y presionar Registrar.
 
 - Para iniciar sesión, abrir el icono de perfil, ingresar correo y contraseña y presionar Aceptar.
 
-📰 Blog de Moda
+## 📰 Blog de Moda
 
 - Sección de solo lectura con actualizaciones, textos e imágenes sobre tendencias de moda.
 
-🛍️ Productos & Catálogo
+## 🛍️ Productos & Catálogo
 
 - Desde Productos, el usuario puede navegar categorías y ver detalles de cada artículo.
 
 - Cada producto puede agregarse al carrito desde su vista individual.
 
-🛒 Carrito de Compras
+## 🛒 Carrito de Compras
 
 Muestra:
 
@@ -31,7 +31,7 @@ Muestra:
 - Subtotal, IVA y total
 - Incluye el botón Continuar con el pedido.
 
-👤 Perfil de Usuario
+## 👤 Perfil de Usuario
 
 - El usuario puede actualizar:
 
@@ -43,11 +43,11 @@ Muestra:
 
 - Correo electrónico
 
-🏷️ Marcas
+## 🏷️ Marcas
 
 - Sección donde se listan todas las marcas disponibles en el sistema.
 
-🛠️ Dashboard Administrativo (solo administradores)
+## 🛠️ Dashboard Administrativo (solo administradores)
 👥 Usuarios
 
 - Crear, ver, editar y eliminar usuarios.
@@ -64,4 +64,4 @@ Muestra:
 
 - Administrar perfiles: creación, edición, visualización y eliminación
 
-[Documento](url)
+[Documento](https://docs.google.com/document/d/1iBgFsb84T_s3Fd1JIxXyCaBm1RBAxp3X/edit?usp=drive_link&ouid=104972620906924971489&rtpof=true&sd=true)
