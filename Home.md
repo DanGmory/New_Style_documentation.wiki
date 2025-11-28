@@ -19,7 +19,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Backend / API](Backend)
 - [Frontend / UI](Frontend_UI)
 - [Implementacion](Implementacion)
-- [Manual De Usuario](Manual De Usuario)
+- [Manual De Usuario](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-De-Usuario)
 - [Alcance](Alcance)
 - [Responsables](Responsabilidades)
 - [Concluciones](Concluciones)
