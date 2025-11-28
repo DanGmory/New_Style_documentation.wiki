@@ -21,6 +21,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Frontend / UI](Frontend_UI)
 - [Implementacion](Implementacion)
 - [Manual De Usuario](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-De-Usuario)
+. [Plan de Mirgacion de datos (Postgres)](url)
 - [Alcance](Alcance)
 - [Responsables](Responsabilidades)
 - [Concluciones](Concluciones)
