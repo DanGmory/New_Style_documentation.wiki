@@ -30,4 +30,4 @@ El documento está organizado en las siguientes secciones principales:
 ## Estado actual del documento
 Este archivo corresponde a la **plantilla base** (versión v1) que será completada con la información recolectada durante el levantamiento del inventario de condiciones del sistema actual, como paso previo a la migración o implantación del nuevo sistema **“New Style”**.
 
-[Documento](https://github.com/DanGmory/New_Style_documentation/wiki/Inventario-de-Condiciones-del-Sistema)
+[Documento](https://docs.google.com/document/d/1QVdnIL7MduS8L-icoEd46xHuUHZOUxY4/edit?usp=drive_link&ouid=104972620906924971489&rtpof=true&sd=true)
