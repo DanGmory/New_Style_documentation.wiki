@@ -13,7 +13,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 
 - [Objetivos](Objetivos)
 - [Alcance](Alcance)
-- [Testing y Calidad](Testing y Calidad)
+- [Testing y Calidad](Documento de Testing y Calidad)[Testing y Calidad](url)
 - [Arquitectura](Arquitectura)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
 - [Backend / API](Backend)
