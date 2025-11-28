@@ -23,7 +23,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Testing y Calidad](https://github.com/DanGmory/New_Style_documentation/wiki/Documento-de-Testing-y-Calidad)
 - [Responsables](Responsabilidades)
 - [Manual Tecnico](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-Usuarios-y-Personal)
-- [Manual Usuario](url)
+- [Manual Usuario](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-de-Usuario-Web)
 - [Plan de Capacitacion y Formacion](url)
 - [Concluciones](Concluciones)
 
