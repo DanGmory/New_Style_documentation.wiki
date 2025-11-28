@@ -25,6 +25,6 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Alcance](Alcance)
 - [Responsables](Responsabilidades)
 - [Concluciones](Concluciones)
-- [Manual Tecnico](url)
+- [Manual Tecnico](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-Usuarios-y-Personal)
 
 
