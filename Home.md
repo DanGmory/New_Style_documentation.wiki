@@ -13,7 +13,6 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 
 - [Objetivos](Objetivos)
 - [Alcance](Alcance)
-- [Testing y Calidad](https://github.com/DanGmory/New_Style_documentation/wiki/Documento-de-Testing-y-Calidad)
 - [Inventario de Condiciones del Sistema](https://github.com/DanGmory/New_Style_documentation/wiki/Inventario-de-Condiciones-del-Sistema)
 - [Arquitectura](Arquitectura)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
@@ -21,6 +20,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Frontend / UI](Frontend_UI)
 - [Implementacion](Implementacion)
 - [Plan de Migacion de datos (Postgres)](https://github.com/DanGmory/New_Style_documentation/wiki/Plan-de-Migacion-de-datos-(Postgres))
+- [Testing y Calidad](https://github.com/DanGmory/New_Style_documentation/wiki/Documento-de-Testing-y-Calidad)
 - [Responsables](Responsabilidades)
 - [Manual Tecnico](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-Usuarios-y-Personal)
 - [Manual Usuario](url)
