@@ -58,5 +58,5 @@ Frontend
 ├── Bootstrap 5
 ├── Fetch API
 └── CDN para recursos estáticos (opcional)
-
+```
 -[Documento](https://docs.google.com/document/d/1pVs_noTS6afHzjFkZQ5Nuni8AWQTUSrb/edit?usp=drive_link&ouid=104972620906924971489&rtpof=true&sd=true)
