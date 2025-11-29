@@ -1,10 +1,3 @@
-# Resumen:  — New Style Web & Mobile
-
-**Documento:** `Plan de Respaldo y Recuperación.docx`  
-**Proyecto:** New Style (e-commerce + futura app móvil)  
-**Fecha:** 21 de septiembre de 2025  
-**Versión:** 1.0  
-
 ## Objetivos Principales
 - Garantizar **continuidad del negocio** ante cualquier fallo  
 - Minimizar pérdida de datos y tiempo de inactividad  
@@ -72,3 +65,5 @@
 | Revisión y actualización del plan| Anual o tras cambios | Septiembre 2025 | Septiembre 2026 |
 
 **Estado actual:** Plan aprobado y en vigencia. Listo para aplicarse tras el Go-Live del 15/12/2025 y la migración final a PostgreSQL.
+
+[Documento](https://docs.google.com/document/d/1ovAh9w-I8ZPQfvyjGaHsGN-fILK6ktDD/edit?usp=drive_link&ouid=104972620906924971489&rtpof=true&sd=true)
