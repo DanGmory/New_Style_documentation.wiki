@@ -24,6 +24,6 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Responsables](Responsabilidades)
 - [Manual Tecnico](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-Usuarios-y-Personal)
 - [Manual Usuario](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-de-Usuario-Web)
-- [Plan de Capacitacion y Formacion](url)
+- [Plan de Capacitacion y Formacion](https://github.com/DanGmory/New_Style_documentation/wiki/Plan-de-Capacitacion-y-Formacion)
 - [Concluciones](Concluciones)
 
