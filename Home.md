@@ -16,6 +16,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Diagrama de despliegue](https://github.com/DanGmory/New_Style_documentation/wiki/Diagrama-de-despliegue)
 - [Inventario de Condiciones del Sistema](https://github.com/DanGmory/New_Style_documentation/wiki/Inventario-de-Condiciones-del-Sistema)
 - [Arquitectura](Arquitectura)
+- [Arquitectura DAS](url)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
 - [Backend / API](Backend)
 - [Frontend / UI](Frontend_UI)
