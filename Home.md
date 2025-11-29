@@ -13,6 +13,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 
 - [Objetivos](Objetivos)
 - [Alcance](Alcance)
+- [Diagrama de despliegue](url)
 - [Inventario de Condiciones del Sistema](https://github.com/DanGmory/New_Style_documentation/wiki/Inventario-de-Condiciones-del-Sistema)
 - [Arquitectura](Arquitectura)
 - [Calidad ISO/IEC 25010](Calidad_ISO25010)
