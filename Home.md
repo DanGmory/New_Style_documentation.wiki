@@ -22,7 +22,7 @@ Ofrecer una experiencia moderna y confiable de compra en línea, destacando la e
 - [Frontend / UI](Frontend_UI)
 - [Implementacion](Implementacion)
 - [Plan de Migacion de datos (Postgres)](https://github.com/DanGmory/New_Style_documentation/wiki/Plan-de-Migacion-de-datos-(Postgres))
-- [Plan de instalacion y despluegue](https://github.com/DanGmory/New_Style_documentation/wiki/Plan-de-despliegue)
+- [Plan de instalacion y despliegue](https://github.com/DanGmory/New_Style_documentation/wiki/Plan-de-despliegue)
 - [Responsables](Responsabilidades)
 - [Manual Tecnico](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-Usuarios-y-Personal)
 - [Manual Usuario](https://github.com/DanGmory/New_Style_documentation/wiki/Manual-de-Usuario-Web)
